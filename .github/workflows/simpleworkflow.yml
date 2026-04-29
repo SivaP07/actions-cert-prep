@@ -1,0 +1,13 @@
+name: my first worflow
+on: 
+  workflow_dispatch
+jobs:
+  simple_job:
+    name: first job in this worflow
+    runs-on: ubuntu-latest
+    steps:
+      - name: first step in this job
+        run: echo "This is the first step of the job"
+      - name: Second step of this job
+        shell: python
+        run: print("This is the second step printed using Python Shell")
