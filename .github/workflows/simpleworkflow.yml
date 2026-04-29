@@ -8,7 +8,10 @@ jobs:
     steps:
       - name: to list the files
         shell: all
-        run: ls
+        run: 
+          ls
+          pwd
+          ls -all
   simple_job:
     name: first job in this worflow
     runs-on: ubuntu-latest
