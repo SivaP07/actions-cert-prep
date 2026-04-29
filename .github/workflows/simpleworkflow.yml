@@ -7,6 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: to list the files
+        shell: bash
         run: 
           ls
           pwd
